@@ -122,7 +122,7 @@ function generateTags(prompt: string): string[] {
     }
 
     if (tags.length === 0) tags.push('procedure', 'nieuw');
-    return [...new Set(tags)]; // deduplicate
+    return Array.from(new Set(tags)); // deduplicate
 }
 
 /**
